@@ -1,4 +1,4 @@
-Sun Nov 29 23:00:11 UTC 2026
+Tue Dec  1 07:32:33 UTC 2026
 checked:
 200 https://global.toyota/jp/ir/library/annual/index.html
 200 https://global.toyota/jp/newsroom/
